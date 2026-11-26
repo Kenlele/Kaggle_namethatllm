@@ -1,0 +1,24 @@
+# Data & artifacts (never commit competition data or large weights to GitHub!)
+data/
+outputs/
+*.zip
+*.parquet
+*.csv
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# OS / IDE / secrets
+.DS_Store
+.env
+kaggle.json
